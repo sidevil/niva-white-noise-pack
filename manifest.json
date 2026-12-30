@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "id": "airplane",
+      "title": "Airplane Cabin",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/airplane.mp3",
+      "sizeBytes": 840264,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "airport",
+      "title": "Airport Terminal",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/airport.mp3",
+      "sizeBytes": 4501440,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "alarm",
+      "title": "Alarm Clock",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/alarm.mp3",
+      "sizeBytes": 133747,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.7,
+      "isActive": true
+    },
+    {
+      "id": "ambulancesiren",
+      "title": "Ambulance Siren",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/ambulancesiren.mp3",
+      "sizeBytes": 337224,
+      "defaultVolume": 0.3,
+      "gainTrim": 0.65,
+      "isActive": true
+    },
+    {
+      "id": "beehive",
+      "title": "Beehive Buzz",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/beehive.mp3",
+      "sizeBytes": 978816,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "birds",
+      "title": "Forest Birds",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/birds.mp3",
+      "sizeBytes": 2059536,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "boilingwater",
+      "title": "Boiling Water",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/boilingwater.mp3",
+      "sizeBytes": 526603,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "bubbles",
+      "title": "Water Bubbles",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/bubbles.mp3",
+      "sizeBytes": 102912,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "busystreet",
+      "title": "Busy Street",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/busystreet.mp3",
+      "sizeBytes": 2328744,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "cafe",
+      "title": "Coffee Shop Cafe",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/cafe.mp3",
+      "sizeBytes": 1776720,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "campfire",
+      "title": "Campfire Crackle",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/campfire.mp3",
+      "sizeBytes": 3245619,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "carousel",
+      "title": "Carousel Music Box",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/carousel.mp3",
+      "sizeBytes": 2326344,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "catpurring",
+      "title": "Cat Purring",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/catpurring.mp3",
+      "sizeBytes": 450384,
+      "defaultVolume": 0.55,
+      "gainTrim": 1.0,
+      "isActive": true
+    },
+    {
+      "id": "ceilingfan",
+      "title": "Ceiling Fan",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/ceilingfan.mp3",
+      "sizeBytes": 179273,
+      "defaultVolume": 0.6,
+      "gainTrim": 1.0,
+      "isActive": true
+    },
+    {
+      "id": "chickens",
+      "title": "Farm Chickens",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/chickens.mp3",
+      "sizeBytes": 5017248,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "church",
+      "title": "Church Ambience",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/church.mp3",
+      "sizeBytes": 772224,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "clock",
+      "title": "Clock Ticking",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/clock.mp3",
+      "sizeBytes": 90674,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.75,
+      "isActive": true
+    },
+    {
+      "id": "constructionsite",
+      "title": "Construction Site",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/constructionsite.mp3",
+      "sizeBytes": 1571208,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.7,
+      "isActive": true
+    },
+    {
+      "id": "cows",
+      "title": "Pasture Cows",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/cows.mp3",
+      "sizeBytes": 557928,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "crickets",
+      "title": "Night Crickets",
+      "category": "Forest & Night",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/crickets.mp3",
+      "sizeBytes": 2841144,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "crowd",
+      "title": "Crowd Murmur",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/crowd.mp3",
+      "sizeBytes": 610200,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "crowded_bar",
+      "title": "Crowded Lounge",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/crowded-bar.mp3",
+      "sizeBytes": 855192,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "crows",
+      "title": "Crows Calling",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/crows.mp3",
+      "sizeBytes": 775776,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.75,
+      "isActive": true
+    },
+    {
+      "id": "dogbarking",
+      "title": "Dog Barking",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/dogbarking.mp3",
+      "sizeBytes": 226488,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.7,
+      "isActive": true
+    },
+    {
+      "id": "droplets",
+      "title": "Water Droplets",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/droplets.mp3",
+      "sizeBytes": 798168,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "dryer",
+      "title": "Clothes Dryer",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/dryer.mp3",
+      "sizeBytes": 136692,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "fireworks",
+      "title": "Distant Fireworks",
+      "category": "Wind & Storm",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/fireworks.mp3",
+      "sizeBytes": 581400,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.75,
+      "isActive": true
+    },
+    {
+      "id": "frog",
+      "title": "Pond Frogs",
+      "category": "Forest & Night",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/frog.mp3",
+      "sizeBytes": 1572960,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "heavyrain",
+      "title": "Heavy Rain",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/heavyrain.mp3",
+      "sizeBytes": 541741,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "highway",
+      "title": "Highway Hum",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/highway.mp3",
+      "sizeBytes": 1671552,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "horsegallop",
+      "title": "Horse Gallop",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/horsegallop.mp3",
+      "sizeBytes": 169968,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "howlingwind",
+      "title": "Howling Wind",
+      "category": "Wind & Storm",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/howlingwind.mp3",
+      "sizeBytes": 522840,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "insidetrain",
+      "title": "Inside Train",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/insidetrain.mp3",
+      "sizeBytes": 1441920,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "jungle",
+      "title": "Jungle Canopy",
+      "category": "Forest & Night",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/jungle.mp3",
+      "sizeBytes": 4077048,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "keyboard",
+      "title": "Mechanical Keyboard",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/keyboard.mp3",
+      "sizeBytes": 388702,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "laboratory",
+      "title": "Lab Hum",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/laboratory.mp3",
+      "sizeBytes": 384384,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "laundryroom",
+      "title": "Laundry Room",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/laundryroom.mp3",
+      "sizeBytes": 737186,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "library",
+      "title": "Quiet Library",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/library.mp3",
+      "sizeBytes": 3825455,
+      "defaultVolume": 0.45,
+      "gainTrim": 1.0,
+      "isActive": true
+    },
+    {
+      "id": "lightrain",
+      "title": "Light Rain",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/lightrain.mp3",
+      "sizeBytes": 3775087,
+      "defaultVolume": 0.6,
+      "gainTrim": 1.0,
+      "isActive": true
+    },
+    {
+      "id": "morsecode",
+      "title": "Morse Code",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/morsecode.mp3",
+      "sizeBytes": 228312,
+      "defaultVolume": 0.35,
+      "gainTrim": 0.75,
+      "isActive": true
+    },
+    {
+      "id": "nightvillage",
+      "title": "Night Village",
+      "category": "Forest & Night",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/nightvillage.mp3",
+      "sizeBytes": 2282322,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "office",
+      "title": "Office Ambience",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/office.mp3",
+      "sizeBytes": 1965408,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "owl",
+      "title": "Night Owl",
+      "category": "Forest & Night",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/owl.mp3",
+      "sizeBytes": 97309,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "paper",
+      "title": "Page Turning",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/paper.mp3",
+      "sizeBytes": 156480,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "raincarroof",
+      "title": "Rain on Car Roof",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/raincarroof.mp3",
+      "sizeBytes": 245005,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "rainonleaves",
+      "title": "Rain on Leaves",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/rainonleaves.mp3",
+      "sizeBytes": 697080,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "rainontent",
+      "title": "Rain on Tent",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/rainontent.mp3",
+      "sizeBytes": 1494072,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "rainonumbrella",
+      "title": "Rain on Umbrella",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/rainonumbrella.mp3",
+      "sizeBytes": 1040122,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "rainonwindow",
+      "title": "Rain on Window",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/rainonwindow.mp3",
+      "sizeBytes": 838145,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "restaurant",
+      "title": "Restaurant Dining",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/restaurant.mp3",
+      "sizeBytes": 3552736,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "river",
+      "title": "River Stream",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/river.mp3",
+      "sizeBytes": 3895214,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "road",
+      "title": "Distant Road",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/road.mp3",
+      "sizeBytes": 1548480,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "rowingboat",
+      "title": "Rowing Boat",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/rowingboat.mp3",
+      "sizeBytes": 597072,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "sailboat",
+      "title": "Sailboat Waves",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/sailboat.mp3",
+      "sizeBytes": 2186472,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "seagulls",
+      "title": "Coastal Seagulls",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/seagulls.mp3",
+      "sizeBytes": 519900,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "sheep",
+      "title": "Meadow Sheep",
+      "category": "Animals",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/sheep.mp3",
+      "sizeBytes": 716640,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "singingbowl",
+      "title": "Tibetan Singing Bowl",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/singingbowl.mp3",
+      "sizeBytes": 431808,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "slideprojector",
+      "title": "Slide Projector",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/slideprojector.mp3",
+      "sizeBytes": 1888392,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "submarine",
+      "title": "Submarine Sonar",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/submarine.mp3",
+      "sizeBytes": 696408,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "subwaystation",
+      "title": "Subway Station",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/subwaystation.mp3",
+      "sizeBytes": 2243112,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "supermarket",
+      "title": "Supermarket Ambience",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/supermarket.mp3",
+      "sizeBytes": 2315472,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "temple",
+      "title": "Temple Ambience",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/temple.mp3",
+      "sizeBytes": 1558056,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "thunder",
+      "title": "Rolling Thunder",
+      "category": "Wind & Storm",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/thunder.mp3",
+      "sizeBytes": 2193449,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "traffic",
+      "title": "City Traffic",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/traffic.mp3",
+      "sizeBytes": 452324,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "train",
+      "title": "Passing Train",
+      "category": "City & Transit",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/train.mp3",
+      "sizeBytes": 1277043,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "tuningradio",
+      "title": "Tuning Radio",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/tuningradio.mp3",
+      "sizeBytes": 769551,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.8,
+      "isActive": true
+    },
+    {
+      "id": "typewriter",
+      "title": "Typewriter",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/typewriter.mp3",
+      "sizeBytes": 341160,
+      "defaultVolume": 0.4,
+      "gainTrim": 0.85,
+      "isActive": true
+    },
+    {
+      "id": "underwater",
+      "title": "Underwater",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/underwater.mp3",
+      "sizeBytes": 526008,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "vinyleffect",
+      "title": "Vinyl Crackle",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/vinyleffect.mp3",
+      "sizeBytes": 1556698,
+      "defaultVolume": 0.5,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "walkgravel",
+      "title": "Walking on Gravel",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/walkgravel.mp3",
+      "sizeBytes": 1148568,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "walkleaves",
+      "title": "Walking on Leaves",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/walkleaves.mp3",
+      "sizeBytes": 310632,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "walksnow",
+      "title": "Walking on Snow",
+      "category": "Cozy",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/walksnow.mp3",
+      "sizeBytes": 925248,
+      "defaultVolume": 0.45,
+      "gainTrim": 0.9,
+      "isActive": true
+    },
+    {
+      "id": "washingmachine",
+      "title": "Washing Machine",
+      "category": "Noise",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/washingmachine.mp3",
+      "sizeBytes": 191760,
+      "defaultVolume": 0.55,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "waterfall",
+      "title": "Waterfall",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/waterfall.mp3",
+      "sizeBytes": 551904,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    },
+    {
+      "id": "waves",
+      "title": "Ocean Waves",
+      "category": "Rain & Water",
+      "audioUrl": "https://raw.githubusercontent.com/sidevil/niva-white-noise-pack/main/sounds/waves.mp3",
+      "sizeBytes": 2347690,
+      "defaultVolume": 0.6,
+      "gainTrim": 0.95,
+      "isActive": true
+    }
+  ]
+}
